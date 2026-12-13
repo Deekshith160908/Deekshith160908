@@ -10,8 +10,8 @@
 ### 🚀 About Me
 - 🎓 B.Tech CSE (AIML) - 1st Semester
 - 💻 Building Projects in Python, HTML, CSS, JavaScript
-- 🌱 Currently Building **GreenHorizon Agronomy** - Smart Farming
-- 📡 Building **Off Grid Mesh** - Offline Communication Without Internet
+- 🌱 Built GreenHorizon Agronomy - Smart Farming (Live)
+- 📡 Built Off Grid Mesh - Offline Communication (Live)
 - 🎯 Goal: AI Engineer + Internship in 1st Year
 
 ---
